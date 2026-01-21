@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="Styles.css">
+     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" 
+          rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container">
+        <div id="contactInfo" class="contactInfo">
+            <h1><b>Contact Information</b><br></h1>
+            <p>We listen, because you listen to us</p>
+            <div id="phone">
+                <i class="fa-regular fa-phone"></i>
+                <p> <i class="fa-solid fa-phone"></i> +254743666719</p>
+            </div>
+              <div id="phone">
+                 <i class="fas fa-home"></i>
+                <p>palcherin17@gmail.com</p>
+            </div>
+            <div id="phone">
+                <i class="fa-solid fa-location-crosshairs"></i>
+            </div>
+            <p>Ngong Lane, Nairobi-Kenya</p>
+        </div>
+    <form id="userForm"> 
+        <div id="formMessage">
+        <section id="nameEmail">
+        <label for="username" id="username">Username:</label>
+        <input type="text" id="username" name="name" placeholder="John Doe" required>
+        <br><br>
+        <label for="email" id="email">Email:</label>
+        <u><input type="email" id="email" name="email" placeholder="johndoe@gmail.com" required></u>
+        <br><br>
+        </section>
+        <section id="message">
+        <input type="text" placeholder="Subject" id="subject" name="subject" required>
+        <textarea id="message" name="message" rows="4" cols="50" placeholder="Your message..." required></textarea>
+        <button type="submit" id="submitBtn">Send Message</button>
+        </section>
+        </div>
+      
+    </form>
+    </div>
+   <script src="App.js"></script> 
+</body>
+</html>
